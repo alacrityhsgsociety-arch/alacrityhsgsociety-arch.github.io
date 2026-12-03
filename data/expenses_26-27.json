@@ -3078,48 +3078,156 @@
     "Checked": ""
   },
   {
-    "Category": "",
+    "Category": "Manager Salary",
+    "Sub Category": "",
+    "Date": "3-Dec-2026",
+    "Amount": "₹23,000.00",
+    "Payment To": "ACHYUT OAK",
+    "Mode": "RTGS/IMPS",
+    "Checked": "Yes"
+  },
+  {
+    "Category": "Withdrawl Self",
     "Sub Category": "",
     "Date": "",
-    "Amount": "",
-    "Payment To": "LIFT AMC",
-    "Mode": "",
+    "Amount": "₹30,000.00",
+    "Payment To": "ACHYUT OAK",
+    "Mode": "RTGS/IMPS",
+    "Checked": ""
+  },
+  {
+    "Category": "Sundry",
+    "Sub Category": "Tea",
+    "Date": "1-Dec-2026",
+    "Amount": "₹1,200.00",
+    "Payment To": "STAF TEA",
+    "Mode": "Cash",
+    "Checked": "Yes"
+  },
+  {
+    "Category": "Garden Services",
+    "Sub Category": "",
+    "Date": "05-Dec-2026",
+    "Amount": "₹13,000.00",
+    "Payment To": "BALIRAM KATVATE ",
+    "Mode": "Cheque",
+    "Checked": ""
+  },
+  {
+    "Category": "Security",
+    "Sub Category": "",
+    "Date": "05-Dec-2026",
+    "Amount": "₹64,840.00",
+    "Payment To": "MIS FACILITY SERVICES",
+    "Mode": "Cheque",
+    "Checked": ""
+  },
+  {
+    "Category": "Housekeeping",
+    "Sub Category": "",
+    "Date": "05-Dec-2026",
+    "Amount": "₹46,035.00",
+    "Payment To": "A K SECURITY FORCE (PAN: ACJFA9058M)                                                   ",
+    "Mode": "Cheque",
+    "Checked": ""
+  },
+  {
+    "Category": "Sundry",
+    "Sub Category": "Pest Control",
+    "Date": "05-Dec-2026",
+    "Amount": "₹3,500.00",
+    "Payment To": "Elite Facility Management  (म्यस्कुडो )",
+    "Mode": "Cheque",
+    "Checked": ""
+  },
+  {
+    "Category": "Sundry",
+    "Sub Category": "Transport",
+    "Date": "05-Dec-2026",
+    "Amount": "₹10,440.00",
+    "Payment To": "S. K. FACILITIES ओला कचरा गाडी ",
+    "Mode": "Cheque",
+    "Checked": ""
+  },
+  {
+    "Category": "AMC Lift",
+    "Sub Category": "",
+    "Date": "05-Dec-2026",
+    "Amount": "₹53,660.00",
+    "Payment To": "OIYMPIA ELEVATORS PVT.LTD.",
+    "Mode": "Cheque",
+    "Checked": ""
+  },
+  {
+    "Category": "Housekeeping",
+    "Sub Category": "",
+    "Date": "03-Dec-2026",
+    "Amount": "₹5,000.00",
+    "Payment To": "SUSHAMA SHINDE  सुखा कचरा नेणे ",
+    "Mode": "Cash",
+    "Checked": ""
+  },
+  {
+    "Category": "TDS Payment",
+    "Sub Category": "",
+    "Date": "",
+    "Amount": "₹1,960.00",
+    "Payment To": "MIS FACILITY SERVICES नवीन सिक्युरिटी  ROW 282",
+    "Mode": "RTGS/IMPS",
+    "Checked": ""
+  },
+  {
+    "Category": "TDS Payment",
+    "Sub Category": "",
+    "Date": "",
+    "Amount": "₹915.00",
+    "Payment To": "A K SECURITY FORCE (PAN: ACJFA9058M)                                                   ",
+    "Mode": "RTGS/IMPS",
+    "Checked": ""
+  },
+  {
+    "Category": "TDS Payment",
+    "Sub Category": "",
+    "Date": "",
+    "Amount": "₹360.00",
+    "Payment To": "Pramod Enterprises  ROW 281  ",
+    "Mode": "RTGS/IMPS",
+    "Checked": ""
+  },
+  {
+    "Category": "TDS Payment",
+    "Sub Category": "",
+    "Date": "",
+    "Amount": "₹545.00",
+    "Payment To": "OIYMPIA ELEVATORS PVT.LTD.",
+    "Mode": "RTGS/IMPS",
     "Checked": ""
   },
   {
     "Category": "",
     "Sub Category": "",
-    "Date": "",
-    "Amount": "",
-    "Payment To": "SC",
-    "Mode": "",
+    "Date": "03-Dec-2026",
+    "Amount": "₹140.00",
+    "Payment To": "Sahil copy लिफ्ट मधिल पोस्टर 12year 4no",
+    "Mode": "Cash",
     "Checked": ""
   },
   {
     "Category": "",
     "Sub Category": "",
-    "Date": "",
-    "Amount": "",
-    "Payment To": "HO",
-    "Mode": "",
+    "Date": "03-Dec-2026",
+    "Amount": "₹490.00",
+    "Payment To": "plus point  aer matic Lift club tolite ",
+    "Mode": "Cash",
     "Checked": ""
   },
   {
     "Category": "",
     "Sub Category": "",
-    "Date": "",
-    "Amount": "",
-    "Payment To": "GARBAG",
-    "Mode": "",
-    "Checked": ""
-  },
-  {
-    "Category": "",
-    "Sub Category": "",
-    "Date": "",
-    "Amount": "",
-    "Payment To": "BAL",
-    "Mode": "",
+    "Date": "03-Dec-2026",
+    "Amount": "₹470.00",
+    "Payment To": "pluse hardware फावडे ,कनेक्टर रिमोट सेल",
+    "Mode": "Cash",
     "Checked": ""
   }
 ]
