@@ -3089,7 +3089,7 @@
   {
     "Category": "Withdrawl Self",
     "Sub Category": "",
-    "Date": "",
+    "Date": "6-Dec-2026",
     "Amount": "₹30,000.00",
     "Payment To": "ACHYUT OAK",
     "Mode": "RTGS/IMPS",
@@ -3111,7 +3111,7 @@
     "Amount": "₹13,000.00",
     "Payment To": "BALIRAM KATVATE ",
     "Mode": "Cheque",
-    "Checked": ""
+    "Checked": "Yes"
   },
   {
     "Category": "Security",
@@ -3120,7 +3120,7 @@
     "Amount": "₹64,840.00",
     "Payment To": "MIS FACILITY SERVICES",
     "Mode": "Cheque",
-    "Checked": ""
+    "Checked": "Yes"
   },
   {
     "Category": "Housekeeping",
@@ -3129,7 +3129,7 @@
     "Amount": "₹46,035.00",
     "Payment To": "A K SECURITY FORCE (PAN: ACJFA9058M)                                                   ",
     "Mode": "Cheque",
-    "Checked": ""
+    "Checked": "Yes"
   },
   {
     "Category": "Sundry",
@@ -3138,7 +3138,7 @@
     "Amount": "₹3,500.00",
     "Payment To": "Elite Facility Management  (म्यस्कुडो )",
     "Mode": "Cheque",
-    "Checked": ""
+    "Checked": "Yes"
   },
   {
     "Category": "Sundry",
@@ -3147,7 +3147,7 @@
     "Amount": "₹10,440.00",
     "Payment To": "S. K. FACILITIES ओला कचरा गाडी ",
     "Mode": "Cheque",
-    "Checked": ""
+    "Checked": "Yes"
   },
   {
     "Category": "AMC Lift",
@@ -3156,7 +3156,7 @@
     "Amount": "₹53,660.00",
     "Payment To": "OIYMPIA ELEVATORS PVT.LTD.",
     "Mode": "Cheque",
-    "Checked": ""
+    "Checked": "Yes"
   },
   {
     "Category": "Housekeeping",
@@ -3165,7 +3165,7 @@
     "Amount": "₹5,000.00",
     "Payment To": "SUSHAMA SHINDE  सुखा कचरा नेणे ",
     "Mode": "Cash",
-    "Checked": ""
+    "Checked": "Yes"
   },
   {
     "Category": "TDS Payment",
@@ -3210,7 +3210,7 @@
     "Amount": "₹140.00",
     "Payment To": "Sahil copy लिफ्ट मधिल पोस्टर 12year 4no",
     "Mode": "Cash",
-    "Checked": ""
+    "Checked": "Yes"
   },
   {
     "Category": "",
@@ -3219,7 +3219,7 @@
     "Amount": "₹490.00",
     "Payment To": "plus point  aer matic Lift club tolite ",
     "Mode": "Cash",
-    "Checked": ""
+    "Checked": "Yes"
   },
   {
     "Category": "",
@@ -3228,7 +3228,7 @@
     "Amount": "₹470.00",
     "Payment To": "pluse hardware फावडे ,कनेक्टर रिमोट सेल",
     "Mode": "Cash",
-    "Checked": ""
+    "Checked": "Yes"
   },
   {
     "Category": "",
@@ -3237,7 +3237,7 @@
     "Amount": "₹760.00",
     "Payment To": "mahadev ent झाडु  acid ,dry mop,",
     "Mode": "Cash",
-    "Checked": ""
+    "Checked": "Yes"
   },
   {
     "Category": "",
@@ -3246,7 +3246,7 @@
     "Amount": "₹4,500.00",
     "Payment To": "NABIRASOLL GARBAG BIG TEMPO",
     "Mode": "Cash",
-    "Checked": ""
+    "Checked": "Yes"
   },
   {
     "Category": "",
@@ -3255,7 +3255,7 @@
     "Amount": "₹300.00",
     "Payment To": "Surya plumber club बेसिन रिपेअर ",
     "Mode": "Cash",
-    "Checked": ""
+    "Checked": "Yes"
   },
   {
     "Category": "",
@@ -3264,7 +3264,7 @@
     "Amount": "₹200.00",
     "Payment To": "कटर मशीन ला पेट्रोल, oil बाटलीत घेतले मुळे बिल नाही ",
     "Mode": "Cash",
-    "Checked": ""
+    "Checked": "Yes"
   },
   {
     "Category": "",
@@ -3273,6 +3273,6 @@
     "Amount": "₹990.00",
     "Payment To": "शेती उद्योग garden  खत युरिया बोनमिल ",
     "Mode": "Cash",
-    "Checked": ""
+    "Checked": "Yes"
   }
 ]
