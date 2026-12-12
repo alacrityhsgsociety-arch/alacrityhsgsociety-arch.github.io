@@ -3290,7 +3290,25 @@
     "Date": "",
     "Amount": "₹20,000.00",
     "Payment To": "Achyut Oak ",
-    "Mode": "",
+    "Mode": "RTGS/IMPS",
+    "Checked": ""
+  },
+  {
+    "Category": "",
+    "Sub Category": "",
+    "Date": "11-Dec-2026",
+    "Amount": "₹1,470.00",
+    "Payment To": "D Mart लिफ्ट शाफ्ट मध्ये लावणे साठी बल्ब 30नग ",
+    "Mode": "Cash",
+    "Checked": ""
+  },
+  {
+    "Category": "",
+    "Sub Category": "",
+    "Date": "",
+    "Amount": "",
+    "Payment To": "",
+    "Mode": "Cash",
     "Checked": ""
   }
 ]
