@@ -2930,8 +2930,8 @@
     "Date": "02-Nov-2026",
     "Amount": "₹200.00",
     "Payment To": "plus hardware garden pipe fitting ",
-    "Mode": "",
-    "Checked": ""
+    "Mode": "Cash",
+    "Checked": "Yes"
   },
   {
     "Category": "Sundry",
@@ -2940,7 +2940,7 @@
     "Amount": "₹600.00",
     "Payment To": "Oak आकाश कंदील ",
     "Mode": "Cash",
-    "Checked": ""
+    "Checked": "Yes"
   },
   {
     "Category": "Sundry",
@@ -2949,7 +2949,7 @@
     "Amount": "₹2,500.00",
     "Payment To": "dinesh plumber B sr 3 flush line check  आणि व्हाव बसवुन लिंक बंद केले ",
     "Mode": "Cash",
-    "Checked": ""
+    "Checked": "Yes"
   },
   {
     "Category": "Sundry",
@@ -2958,7 +2958,7 @@
     "Amount": "₹2,080.00",
     "Payment To": "श्री शेती उद्योग लान साठी खत सापाचे औषध ",
     "Mode": "Cash",
-    "Checked": ""
+    "Checked": "Yes"
   },
   {
     "Category": "Sundry",
@@ -2967,7 +2967,7 @@
     "Amount": "₹2,000.00",
     "Payment To": "dinesh plumber  A sr 6 flush line लिंक रिपेअर B सिरिअल 2 लाईन लिंक चेक करून लाईन चालू केली ",
     "Mode": "Cash",
-    "Checked": ""
+    "Checked": "Yes"
   },
   {
     "Category": "Sundry",
@@ -2976,7 +2976,7 @@
     "Amount": "₹2,000.00",
     "Payment To": "Kiran A &B wing समोर केसिग पट्टी मारून 4 हॅलोजन बसवले ",
     "Mode": "Cash",
-    "Checked": ""
+    "Checked": "Yes"
   },
   {
     "Category": "Sundry",
@@ -2985,7 +2985,7 @@
     "Amount": "₹2,187.00",
     "Payment To": "plus hardware वायर केसिग पट्टी ,A, B plumbing materials फ्लश लाईन रिपेअर साठी ",
     "Mode": "Cash",
-    "Checked": ""
+    "Checked": "Yes"
   },
   {
     "Category": "Sundry",
@@ -2994,7 +2994,7 @@
     "Amount": "₹279.00",
     "Payment To": "Amazon USB cable ",
     "Mode": "Cash",
-    "Checked": ""
+    "Checked": "Yes"
   },
   {
     "Category": "Sundry",
@@ -3003,16 +3003,7 @@
     "Amount": "₹900.00",
     "Payment To": "vishal Light A wing Lift car light ",
     "Mode": "Cash",
-    "Checked": ""
-  },
-  {
-    "Category": "Diesel for DG",
-    "Sub Category": "",
-    "Date": "13-Nov-2026",
-    "Amount": "₹3,000.00",
-    "Payment To": "Chandere Petroleum ",
-    "Mode": "",
-    "Checked": ""
+    "Checked": "Yes"
   },
   {
     "Category": "Diesel for DG",
@@ -3021,7 +3012,16 @@
     "Amount": "₹3,000.00",
     "Payment To": "Chandere Petroleum ",
     "Mode": "Cash",
-    "Checked": ""
+    "Checked": "Yes"
+  },
+  {
+    "Category": "Diesel for DG",
+    "Sub Category": "",
+    "Date": "13-Nov-2026",
+    "Amount": "₹3,000.00",
+    "Payment To": "Chandere Petroleum ",
+    "Mode": "Cash",
+    "Checked": "Yes"
   },
   {
     "Category": "Diesel for DG",
@@ -3030,7 +3030,7 @@
     "Amount": "₹2,000.00",
     "Payment To": "Chandere Petroleum ",
     "Mode": "Cash",
-    "Checked": ""
+    "Checked": "Yes"
   },
   {
     "Category": "Sundry",
@@ -3039,7 +3039,7 @@
     "Amount": "₹1,500.00",
     "Payment To": "Aryan  R point printer repairing ",
     "Mode": "Cash",
-    "Checked": ""
+    "Checked": "Yes"
   },
   {
     "Category": "",
@@ -3048,7 +3048,7 @@
     "Amount": "₹1,110.00",
     "Payment To": "Mahadev Enterprises ",
     "Mode": "Cash",
-    "Checked": ""
+    "Checked": "Yes"
   },
   {
     "Category": "",
@@ -3057,7 +3057,7 @@
     "Amount": "₹1,250.00",
     "Payment To": "केशर स्विट समोसा 50",
     "Mode": "Cash",
-    "Checked": ""
+    "Checked": "Yes"
   },
   {
     "Category": "MSEB Electricity",
@@ -3075,7 +3075,7 @@
     "Amount": "₹300.00",
     "Payment To": "OAK agm tea 20",
     "Mode": "Cash",
-    "Checked": ""
+    "Checked": "Yes"
   },
   {
     "Category": "Manager Salary",
@@ -3282,12 +3282,12 @@
     "Amount": "₹6,955.00",
     "Payment To": "प्रवीण एटरप्रायजेस खडी, सिमेंट, Sand podium work ",
     "Mode": "Cash",
-    "Checked": ""
+    "Checked": "Yes"
   },
   {
     "Category": "Withdrawl Self",
     "Sub Category": "",
-    "Date": "",
+    "Date": "13-Dec-2026",
     "Amount": "₹20,000.00",
     "Payment To": "Achyut Oak ",
     "Mode": "RTGS/IMPS",
@@ -3300,6 +3300,15 @@
     "Amount": "₹1,470.00",
     "Payment To": "D Mart लिफ्ट शाफ्ट मध्ये लावणे साठी बल्ब 30नग ",
     "Mode": "Cash",
+    "Checked": "Yes"
+  },
+  {
+    "Category": "",
+    "Sub Category": "",
+    "Date": "",
+    "Amount": "",
+    "Payment To": "cement ",
+    "Mode": "Cash",
     "Checked": ""
   },
   {
@@ -3307,8 +3316,17 @@
     "Sub Category": "",
     "Date": "",
     "Amount": "",
-    "Payment To": "",
-    "Mode": "Cash",
+    "Payment To": "braking ",
+    "Mode": "",
+    "Checked": ""
+  },
+  {
+    "Category": "",
+    "Sub Category": "",
+    "Date": "",
+    "Amount": "",
+    "Payment To": "मेस्त्री बिगारी ",
+    "Mode": "",
     "Checked": ""
   }
 ]
