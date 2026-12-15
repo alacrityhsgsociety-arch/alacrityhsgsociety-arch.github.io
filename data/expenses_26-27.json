@@ -3204,7 +3204,7 @@
     "Checked": ""
   },
   {
-    "Category": "",
+    "Category": "Sundry",
     "Sub Category": "",
     "Date": "03-Dec-2026",
     "Amount": "₹140.00",
@@ -3213,7 +3213,7 @@
     "Checked": "Yes"
   },
   {
-    "Category": "",
+    "Category": "Sundry",
     "Sub Category": "",
     "Date": "03-Dec-2026",
     "Amount": "₹490.00",
@@ -3222,7 +3222,7 @@
     "Checked": "Yes"
   },
   {
-    "Category": "",
+    "Category": "Sundry",
     "Sub Category": "",
     "Date": "03-Dec-2026",
     "Amount": "₹470.00",
@@ -3231,7 +3231,7 @@
     "Checked": "Yes"
   },
   {
-    "Category": "",
+    "Category": "Sundry",
     "Sub Category": "",
     "Date": "04-Dec-2026",
     "Amount": "₹760.00",
@@ -3240,7 +3240,7 @@
     "Checked": "Yes"
   },
   {
-    "Category": "",
+    "Category": "Sundry",
     "Sub Category": "",
     "Date": "04-Dec-2026",
     "Amount": "₹4,500.00",
@@ -3249,7 +3249,7 @@
     "Checked": "Yes"
   },
   {
-    "Category": "",
+    "Category": "Sundry",
     "Sub Category": "",
     "Date": "04-Dec-2026",
     "Amount": "₹300.00",
@@ -3258,7 +3258,7 @@
     "Checked": "Yes"
   },
   {
-    "Category": "",
+    "Category": "Sundry",
     "Sub Category": "",
     "Date": "04-Dec-2026",
     "Amount": "₹200.00",
@@ -3267,7 +3267,7 @@
     "Checked": "Yes"
   },
   {
-    "Category": "",
+    "Category": "Sundry",
     "Sub Category": "",
     "Date": "05-Dec-2026",
     "Amount": "₹990.00",
@@ -3276,7 +3276,7 @@
     "Checked": "Yes"
   },
   {
-    "Category": "",
+    "Category": "Sundry",
     "Sub Category": "",
     "Date": "05-Dec-2026",
     "Amount": "₹6,955.00",
@@ -3294,7 +3294,7 @@
     "Checked": ""
   },
   {
-    "Category": "",
+    "Category": "Sundry",
     "Sub Category": "",
     "Date": "11-Dec-2026",
     "Amount": "₹1,470.00",
@@ -3328,5 +3328,14 @@
     "Payment To": "मेस्त्री बिगारी ",
     "Mode": "",
     "Checked": ""
+  },
+  {
+    "Category": "MSEB Electricity",
+    "Sub Category": "",
+    "Date": "15-Dec-2026",
+    "Amount": "₹43,340.00",
+    "Payment To": "MSEB Electricity Bill ",
+    "Mode": "RTGS/IMPS",
+    "Checked": "Yes"
   }
 ]
