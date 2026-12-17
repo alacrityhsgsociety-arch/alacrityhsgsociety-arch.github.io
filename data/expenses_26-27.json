@@ -3205,7 +3205,7 @@
   },
   {
     "Category": "Sundry",
-    "Sub Category": "",
+    "Sub Category": "Stationary",
     "Date": "03-Dec-2026",
     "Amount": "₹140.00",
     "Payment To": "Sahil copy लिफ्ट मधिल पोस्टर 12year 4no",
@@ -3214,7 +3214,7 @@
   },
   {
     "Category": "Sundry",
-    "Sub Category": "",
+    "Sub Category": "Medical",
     "Date": "03-Dec-2026",
     "Amount": "₹490.00",
     "Payment To": "plus point  aer matic Lift club tolite ",
@@ -3223,7 +3223,7 @@
   },
   {
     "Category": "Sundry",
-    "Sub Category": "",
+    "Sub Category": "Hardware",
     "Date": "03-Dec-2026",
     "Amount": "₹470.00",
     "Payment To": "pluse hardware फावडे ,कनेक्टर रिमोट सेल",
@@ -3241,7 +3241,7 @@
   },
   {
     "Category": "Sundry",
-    "Sub Category": "",
+    "Sub Category": "Transport",
     "Date": "04-Dec-2026",
     "Amount": "₹4,500.00",
     "Payment To": "NABIRASOLL GARBAG BIG TEMPO",
@@ -3250,7 +3250,7 @@
   },
   {
     "Category": "Sundry",
-    "Sub Category": "",
+    "Sub Category": "Plumbing",
     "Date": "04-Dec-2026",
     "Amount": "₹300.00",
     "Payment To": "Surya plumber club बेसिन रिपेअर ",
@@ -3295,7 +3295,7 @@
   },
   {
     "Category": "Sundry",
-    "Sub Category": "",
+    "Sub Category": "Electrical",
     "Date": "11-Dec-2026",
     "Amount": "₹1,470.00",
     "Payment To": "D Mart लिफ्ट शाफ्ट मध्ये लावणे साठी बल्ब 30नग ",
@@ -3303,30 +3303,30 @@
     "Checked": "Yes"
   },
   {
-    "Category": "",
-    "Sub Category": "",
-    "Date": "",
-    "Amount": "",
-    "Payment To": "cement ",
+    "Category": "Sundry",
+    "Sub Category": "Hardware",
+    "Date": "10-Dec-2026",
+    "Amount": "₹680.00",
+    "Payment To": "CEMENT 2 BAG",
     "Mode": "Cash",
     "Checked": ""
   },
   {
-    "Category": "",
-    "Sub Category": "",
-    "Date": "",
-    "Amount": "",
-    "Payment To": "braking ",
-    "Mode": "",
+    "Category": "Sundry",
+    "Sub Category": "Hardware",
+    "Date": "10-Dec-2026",
+    "Amount": "₹8,000.00",
+    "Payment To": "BHAGAVAN GAVHANE पोडिअम काम तोडणे, मटेरियल वर चढवणे pcc करणे मेस्त्री व बिगारी ",
+    "Mode": "Cash",
     "Checked": ""
   },
   {
-    "Category": "",
-    "Sub Category": "",
-    "Date": "",
-    "Amount": "",
-    "Payment To": "मेस्त्री बिगारी ",
-    "Mode": "",
+    "Category": "Sundry",
+    "Sub Category": "Transport",
+    "Date": "15-Dec-2026",
+    "Amount": "₹6,000.00",
+    "Payment To": "NABIRASOLL  पोडिअम वरील राबिट जिन्याने खाली आणुन गाडी भरून नेणे ",
+    "Mode": "Cash",
     "Checked": ""
   },
   {
@@ -3337,5 +3337,14 @@
     "Payment To": "MSEB Electricity Bill ",
     "Mode": "RTGS/IMPS",
     "Checked": "Yes"
+  },
+  {
+    "Category": "Housekeeping",
+    "Sub Category": "",
+    "Date": "15-Dec-2026",
+    "Amount": "₹280.00",
+    "Payment To": "Mahadev Enterprises ",
+    "Mode": "Cash",
+    "Checked": ""
   }
 ]
