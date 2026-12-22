@@ -3307,7 +3307,7 @@
     "Sub Category": "Hardware",
     "Date": "10-Dec-2026",
     "Amount": "₹680.00",
-    "Payment To": "CEMENT 2 BAG",
+    "Payment To": " oak CEMENT 2 BAG",
     "Mode": "Cash",
     "Checked": ""
   },
@@ -3348,8 +3348,8 @@
     "Checked": ""
   },
   {
-    "Category": "",
-    "Sub Category": "",
+    "Category": "Sundry",
+    "Sub Category": "Plumbing",
     "Date": "4-Dec-2026",
     "Amount": "₹1,570.00",
     "Payment To": "plus hardware बेसिन इनलेट पाईप  शॉप चे बंद करणे साठी एंड कॅप lobby tube light ",
@@ -3357,11 +3357,47 @@
     "Checked": ""
   },
   {
-    "Category": "",
-    "Sub Category": "",
+    "Category": "Sundry",
+    "Sub Category": "Hardware",
     "Date": "17-Dec-2026",
     "Amount": "₹500.00",
     "Payment To": "prime hardware चोकअप साठी केमिकल ",
+    "Mode": "Cash",
+    "Checked": ""
+  },
+  {
+    "Category": "Sundry",
+    "Sub Category": "Plumbing",
+    "Date": "17-Dec-2026",
+    "Amount": "₹1,200.00",
+    "Payment To": " kiran shop chokup end cap fixing",
+    "Mode": "Cash",
+    "Checked": ""
+  },
+  {
+    "Category": "Sundry",
+    "Sub Category": "Electrical",
+    "Date": "18-Dec-2026",
+    "Amount": "₹1,200.00",
+    "Payment To": "patil लिफ्ट कार बाहेरील शाफ्ट मध्ये 44 बलकेट मध्ये नवीन बल्ब लावणे ",
+    "Mode": "Cash",
+    "Checked": ""
+  },
+  {
+    "Category": "Sundry",
+    "Sub Category": "Plumbing",
+    "Date": "18-Dec-2026",
+    "Amount": "₹600.00",
+    "Payment To": "Surya plumber club बेसिन रिपेअर ",
+    "Mode": "Cash",
+    "Checked": ""
+  },
+  {
+    "Category": "",
+    "Sub Category": "",
+    "Date": "22-Dec-2026",
+    "Amount": "₹6,000.00",
+    "Payment To": "NABIRASOLL  पोडिअम वरील राबिट जिन्याने खाली आणुन गाडी भरून नेणे ",
     "Mode": "Cash",
     "Checked": ""
   }
